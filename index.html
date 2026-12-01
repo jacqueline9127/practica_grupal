@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hotel Paraíso - Inicio</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
 
     <!-- Barra de navegación -->
@@ -35,6 +37,63 @@
     <!-- Aquí irá la sección de Destinos -->
 
     <!-- Aquí irá la sección de Viajes -->
+    <!-- Sección de Reservas -->
+    <section id="reservas" class="reservas">
+        <h2>Haz tu Reserva</h2>
+        <p>Completa los datos para asegurar tu próxima estadía con nosotros.</p>
+
+        <form action="#" method="post" class="formulario-reserva">
+            <div class="campo">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+            </div>
+
+            <div class="campo">
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+            </div>
+
+            <div class="campo">
+                <label for="destino">Destino:</label>
+                <select id="destino" name="destino" required>
+                    <option value="">Selecciona un destino</option>
+                    <option value="costa-del-sol">Costa del Sol</option>
+                    <option value="valle-escondido">Valle Escondido</option>
+                    <option value="ciudad-imperial">Ciudad Imperial</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="entrada">Fecha de entrada:</label>
+                <input type="date" id="entrada" name="entrada" required>
+            </div>
+
+            <div class="campo">
+                <label for="salida">Fecha de salida:</label>
+                <input type="date" id="salida" name="salida" required>
+            </div>
+
+            <div class="campo">
+                <label for="huespedes">Cantidad de huéspedes:</label>
+                <input type="number" id="huespedes" name="huespedes" min="1" max="10" value="1" required>
+            </div>
+
+            <div class="campo">
+                <label for="habitacion">Tipo de habitación:</label>
+                <select id="habitacion" name="habitacion" required>
+                    <option value="estandar">Estándar</option>
+                    <option value="doble">Doble</option>
+                    <option value="suite">Suite</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-principal">Confirmar Reserva</button>
+        </form>
+        <h1>primer commit</h1>
+        <h2>segundo commit</h2>
+        <h3>tercer commit</h3>
+    </section>
 
 </body>
+
 </html>
